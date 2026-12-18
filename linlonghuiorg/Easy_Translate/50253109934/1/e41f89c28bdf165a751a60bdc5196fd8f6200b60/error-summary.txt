@@ -1,0 +1,1 @@
+/Users/runner/work/Easy_Translate/Easy_Translate/Translate.xcodeproj: error: Signing for "DefaultTranslationProvider" requires a development team. Select a development team in the Signing & Capabilities editor. (in target 'DefaultTranslationProvider' from project 'Translate')

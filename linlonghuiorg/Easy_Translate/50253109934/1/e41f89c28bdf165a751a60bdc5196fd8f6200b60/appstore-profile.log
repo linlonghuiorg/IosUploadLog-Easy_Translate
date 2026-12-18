@@ -1,0 +1,11 @@
+Bundle ID 资源匹配：com.pik.tuw.zux.dof -> 56FP2V93LS
+证书查询结果：1 个 [ 'DISTRIBUTION' ]
+签名 profile 新建：bundleId=com.pik.tuw.zux.dof profile=appstore-com.pik.tuw.zux.dof-20261218080231910 [id=XDW46Y83L4] uuid=c262be04-5ea4-4215-8914-55ee3eba6176
+Bundle ID 资源匹配：com.pik.tuw.zux.dof.ScreenTranslationBroadcast -> RKD4MVV4R9
+签名 profile 新建：bundleId=com.pik.tuw.zux.dof.ScreenTranslationBroadcast profile=appstore-com.pik.tuw.zux.dof.ScreenTranslationBroadcast-20261218080234853 [id=QUU8S4V6VZ] uuid=4043e071-2ec6-4857-8eff-d2296bcb392b
+Bundle ID 资源匹配：com.pik.tuw.zux.dof.TranslateKeyboard -> 3Q75UH2425
+签名 profile 新建：bundleId=com.pik.tuw.zux.dof.TranslateKeyboard profile=appstore-com.pik.tuw.zux.dof.TranslateKeyboard-20261218080236614 [id=3878PQ7MN7] uuid=90fa4baa-c8dc-4d81-a9e5-1a383cc1cb82
+签名明细：主应用 Translate (com.pik.tuw.zux.dof) App ID 已注册，已自动创建描述文件。能力匹配：App Groups（group.com.linlonghui.share）、Keychain Sharing、Translation
+签名明细：ScreenTranslationBroadcast (com.pik.tuw.zux.dof.ScreenTranslationBroadcast) App ID 已注册，已自动创建描述文件。能力匹配：App Groups（group.com.linlonghui.share）、Keychain Sharing
+签名明细：TranslateKeyboard (com.pik.tuw.zux.dof.TranslateKeyboard) App ID 已注册，已自动创建描述文件。能力匹配：App Groups（group.com.linlonghui.share）
+签名 bundleIds: com.pik.tuw.zux.dof(appstoreconnect, uuid=c262be04-5ea4-4215-8914-55ee3eba6176), com.pik.tuw.zux.dof.ScreenTranslationBroadcast(appstoreconnect, uuid=4043e071-2ec6-4857-8eff-d2296bcb392b), com.pik.tuw.zux.dof.TranslateKeyboard(appstoreconnect, uuid=90fa4baa-c8dc-4d81-a9e5-1a383cc1cb82)
